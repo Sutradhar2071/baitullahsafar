@@ -1,0 +1,29 @@
+.admin-form-card { background: var(--white); border-radius: var(--radius-lg); padding: 36px; box-shadow: var(--shadow); max-width: 860px; }
+
+.image-upload-area {
+  border: 2px dashed var(--border); border-radius: var(--radius);
+  padding: 20px; cursor: pointer; transition: var(--transition);
+  min-height: 180px; display: flex; align-items: center; justify-content: center;
+  overflow: hidden;
+}
+.image-upload-area:hover { border-color: var(--primary); background: rgba(26,82,118,0.02); }
+.upload-placeholder { display: flex; flex-direction: column; align-items: center; gap: 8px; color: var(--text-muted); }
+.upload-placeholder p { font-weight: 600; }
+.upload-placeholder small { font-size: 0.8rem; }
+.img-preview { width: 100%; max-height: 280px; object-fit: cover; border-radius: 8px; }
+
+.array-row { display: flex; gap: 8px; margin-bottom: 8px; }
+.array-btn {
+  border-radius: 8px; padding: 8px 14px; font-size: 0.85rem; font-weight: 600;
+  display: flex; align-items: center; gap: 5px; transition: var(--transition);
+}
+.array-btn.remove { border: 1.5px solid #e74c3c; color: #e74c3c; }
+.array-btn.remove:hover { background: #e74c3c; color: white; }
+.array-btn.remove:disabled { opacity: 0.3; cursor: not-allowed; }
+.array-btn.add { border: 1.5px dashed var(--primary); color: var(--primary); margin-top: 4px; }
+.array-btn.add:hover { background: rgba(26,82,118,0.06); }
+
+.checkbox-group label { display: flex; align-items: center; gap: 10px; font-weight: 600; cursor: pointer; }
+.checkbox-group input[type="checkbox"] { width: 18px; height: 18px; accent-color: var(--primary); }
+
+.form-actions { display: flex; gap: 12px; margin-top: 28px; padding-top: 24px; border-top: 1px solid var(--border); }

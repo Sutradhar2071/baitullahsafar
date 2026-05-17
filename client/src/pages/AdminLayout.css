@@ -1,0 +1,6 @@
+.admin-layout { display: flex; min-height: 100vh; }
+.admin-content { margin-left: 260px; flex: 1; min-height: 100vh; background: #f0f2f5; overflow-x: auto; }
+@media (max-width: 900px) {
+  .admin-sidebar { display: none; }
+  .admin-content { margin-left: 0; }
+}

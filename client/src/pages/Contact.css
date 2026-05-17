@@ -1,0 +1,9 @@
+.contact-grid { display: grid; grid-template-columns: 1fr 1.5fr; gap: 50px; align-items: start; }
+.contact-info-list { display: flex; flex-direction: column; gap: 20px; }
+.contact-info-item { display: flex; align-items: flex-start; gap: 14px; }
+.contact-info-icon { width: 46px; height: 46px; background: rgba(26,82,118,0.1); border-radius: 12px; display: flex; align-items: center; justify-content: center; color: var(--primary); font-size: 1.1rem; flex-shrink: 0; }
+.contact-info-label { font-size: 0.8rem; color: var(--text-muted); font-weight: 600; text-transform: uppercase; margin-bottom: 2px; }
+.contact-info-value { font-weight: 600; color: var(--text); }
+.contact-form-card { background: var(--white); border-radius: var(--radius-lg); padding: 36px; box-shadow: var(--shadow-lg); border: 1px solid var(--border); }
+.contact-form-card h3 { font-family: var(--font-heading); font-size: 1.4rem; color: var(--primary); margin-bottom: 24px; }
+@media (max-width: 768px) { .contact-grid { grid-template-columns: 1fr; } }
